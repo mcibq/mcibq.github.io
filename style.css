@@ -51,8 +51,8 @@ h2 { font-size: clamp(32px, 4vw, 48px); letter-spacing: -2px; line-height: 1.15;
 .controller-screen b { color: #69ff9b; }
 .knobs { display:flex; justify-content: flex-end; gap: 30px; padding: 22px 10px 13px; }
 .knobs i { width: 22px; height: 22px; border-radius: 50%; border: 5px solid #11181d; background: conic-gradient(#b2c2bd 0 8deg,#3b474b 8deg 90deg,#65736f 90deg 180deg,#263137 180deg); box-shadow: 0 4px 5px #0009; }
-.controller-bottom { display: flex; justify-content: space-between; align-items: center; padding: 5px 12px; }
-.pads { display: flex; gap: 22px; }.pads i { width: 25px; height: 25px; border-radius: 5px; background: #174526; border: 1px solid #00a651; box-shadow: inset 0 0 8px #00e67644; }
+.controller-bottom { display: flex; justify-content: space-between; align-items: center; padding: 5px 12px; transform: translateY(40px); }
+.pads { display: flex; gap: 22px; }.pads i { width: 25px; height: 25px; border-radius: 15px; background: #174526; border: 1px solid #00a651; box-shadow: inset 0 0 8px #00e67644; }
 .joystick { width: 37px; height: 37px; border-radius: 50%; background: #10171b; border: 2px solid #58645f; display: grid; place-items: center; }.joystick span { width: 13px; height: 13px; border-radius: 50%; background: #a4b4ac; }
 .controller-label { text-align: center; color: #84928d; font: 7px var(--mono); letter-spacing: 2px; margin-top: 11px; }
 .visual-caption { position: absolute; bottom: 20px; color: #80dba0; font: 9px var(--mono); letter-spacing: 2px; }
