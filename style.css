@@ -14,6 +14,7 @@ a { color: inherit; text-decoration: none; }
 .brand { display: inline-flex; align-items: center; gap: 11px; font-size: 19px; font-weight: 800; letter-spacing: -.8px; }
 .brand-mark { display: grid; place-items: center; width: 77px; height: 31px; color: var(--bg); background: var(--accent); border-radius: 8px; font-size: 17px; }
 .brand-dot, .accent { color: var(--accent); }
+.brand-tech, .accent { color: var(--accent); }
 .main-nav { display: flex; gap: 36px; color: var(--muted); font-size: 13px; }
 .main-nav a:hover, .site-footer a:hover { color: var(--accent); }
 .menu-toggle { display: none; color: var(--text); background: none; border: 0; font-size: 25px; }
@@ -56,6 +57,55 @@ h2 { font-size: clamp(32px, 4vw, 48px); letter-spacing: -2px; line-height: 1.15;
 .joystick { width: 37px; height: 37px; border-radius: 50%; background: #10171b; border: 2px solid #58645f; display: grid; place-items: center; }.joystick span { width: 13px; height: 13px; border-radius: 50%; background: #a4b4ac; }
 .controller-label { text-align: center; color: #84928d; font: 7px var(--mono); letter-spacing: 2px; margin-top: 11px; }
 .visual-caption { position: absolute; bottom: 20px; color: #80dba0; font: 9px var(--mono); letter-spacing: 2px; }
+.forza-visual { background: radial-gradient(ellipse at 50% 45%,#1d5e36 0,#202f29 42%,#18231c 75%); }
+.forza-gauge {
+  width: 390px;
+  height: 230px;
+  margin-top: 8px;
+  padding: 11px;
+  position: relative;
+  color: var(--accent);
+  font-family: var(--mono);
+  text-transform: uppercase;
+  overflow: hidden;
+  border: 1px solid #53745f;
+  border-radius: 15px;
+  background: linear-gradient(145deg,#303c34,#151f19);
+  box-shadow: 0 25px 40px #0008, inset 0 1px 2px #fff3;
+  transform: rotate(-7deg);
+}
+.forza-gauge-screen { width: 590px; height: 320px; transform: scale(.61); transform-origin: top left; }
+.forza-header { height: 128px; display: grid; grid-template-columns: 1fr 1.25fr 1fr; gap: 18px; }
+.forza-title { display: block; color: var(--accent); font-size: 12px; line-height: 1; font-weight: 700; text-align: center; text-shadow: 0 0 8px rgba(0,230,118,.55); }
+.console { width: 100%; height: 128px; border: 1px solid var(--accent); padding: 7px 7px; }
+.console > span { display: block; margin-bottom: 3px; text-align: center; font-size: 12px; font-weight: 700; }
+.console-lines { display: flex; flex-direction: column; }
+.console-lines i { font-style: normal; font-size: 8px; line-height: 1.55; white-space: nowrap; }
+.console-lines b { color: var(--accent); font-weight: 700; }
+.g-force-panel { text-align: center; }
+.g-force { width: 112px; height: 112px; margin: 8px auto 0; position: relative; overflow: hidden; border: 1px solid var(--accent); border-radius: 50%; background: #09130d; box-shadow: inset 0 0 16px rgba(0,230,118,.12); }
+.g-grid { position: absolute; inset: 0; opacity: .45; background-image: linear-gradient(var(--accent) 1px, transparent 1px), linear-gradient(90deg, var(--accent) 1px, transparent 1px); background-size: 7px 7px; }
+.g-force::before, .g-force::after { content: ""; position: absolute; z-index: 1; background: rgba(0,230,118,.4); }
+.g-force::before { width: 1px; height: 100%; left: 50%; }.g-force::after { width: 100%; height: 1px; top: 50%; }
+.g-dot { width: 7px; height: 7px; position: absolute; z-index: 2; left: 52%; top: 49%; border-radius: 50%; background: var(--accent); box-shadow: 0 0 8px var(--accent); }
+.tire-panel .forza-title { margin-bottom: 8px; }
+.tires { height: 98px; display: grid; grid-template-columns: repeat(2, 1fr); grid-template-rows: repeat(2, 1fr); gap: 5px 14px; width: 74px; margin: 0 auto; }
+.tire-column { display: flex; flex-direction: column; align-items: center; }
+.tire-column i { width: 24px; height: 38px; border-radius: 7px; background: linear-gradient(90deg, var(--accent), #69f0ae); box-shadow: 0 0 8px rgba(0,230,118,.33); }
+.tire-column b { font-size: 11px; margin-top: 3px; }
+.telemetry-row { height: 128px; margin-top: 10px; display: grid; grid-template-columns: 1fr .55fr 1.18fr .55fr 1fr; gap: 12px; align-items: end; }
+.metric-block { height: 128px; border: 1px solid rgba(0,230,118,.4); display: flex; flex-direction: column; align-items: center; justify-content: flex-start; }
+.metric-block .forza-title { height: 35px; display: flex; align-items: center; }
+.metric-block strong { display: block; width: 100%; flex: 1; text-align: center; font-size: 58px; line-height: 82px; font-weight: 700; color: var(--accent); text-shadow: 0 0 10px rgba(0,230,118,.44); }
+.gear-block strong { border-top: 1px solid rgba(0,230,118,.4); font-size: 72px; line-height: 92px; }
+.small-block strong { font-size: 16px; line-height: 92px; border-top: 1px solid rgba(0,230,118,.4); }
+.speed-block strong { border-top: 1px solid rgba(0,230,118,.4); font-size: 68px; line-height: 92px; }
+.rpm-block strong { border-top: 1px solid rgba(0,230,118,.4); font-size: 68px; line-height: 92px; }
+.throttle { height: 22px; margin-top: 8px; border: 1px solid rgba(0,230,118,.4); background: #09130d; }
+.throttle i { display: block; width: 16%; height: 100%; background: var(--accent); box-shadow: 0 0 10px rgba(0,230,118,.53); }
+.distance { width: 42%; height: 46px; margin: 8px auto 0; text-align: center; border: 1px solid rgba(0,230,118,.4); }
+.distance span { display: block; margin-top: 5px; font-size: 10px; font-weight: 700; }
+.distance strong { display: block; color: var(--accent); font-size: 15px; line-height: 22px; }
 .project-info { padding: 38px 42px; }
 .project-meta { display: flex; justify-content: space-between; align-items: center; margin-bottom: 26px; }
 .tag { color: var(--accent); font: 9px var(--mono); letter-spacing: 1px; border: 1px solid #00a651; padding: 6px 8px; border-radius: 3px; }
@@ -89,5 +139,14 @@ h2 { font-size: clamp(32px, 4vw, 48px); letter-spacing: -2px; line-height: 1.15;
   .hero { min-height: 550px; padding: 90px 6% 65px; }.hero-decoration { right: -230px; top: 80px; transform: scale(.8); opacity: .28; }h1 { letter-spacing: -2.5px; }.hero-bottom { left: 6%; right: 6%; font-size: 8px; }
   .section { padding: 75px 6%; }.section-heading { display: block; }.section-note { margin-top: 18px; }.project-visual { min-height: 290px; }.controller { width: 82%; transform: scale(.85) rotate(-7deg); }.project-info { padding: 27px 22px; }.project-info h3 { font-size: 25px; }
   .project-grid { grid-template-columns: 1fr; }.project-card { min-height: 195px; }.upcoming-heading { margin-top: 70px; }
+  .forza-gauge { width: 330px; height: 195px; transform: rotate(-7deg); }
+  .forza-gauge-screen { transform: scale(.52); }
+  .forza-header { height: 108px; }
+  .console { height: 108px; }.console-lines i { font-size: 7px; }
+  .g-force { width: 92px; height: 92px; }
+  .tires { height: 82px; }.tire-column i { width: 20px; height: 31px; }
+  .telemetry-row { height: 108px; margin-top: 6px; gap: 7px; }.metric-block { height: 108px; }
+  .metric-block strong { font-size: 42px; line-height: 72px; }.gear-block strong, .speed-block strong, .rpm-block strong { font-size: 54px; line-height: 72px; }.small-block strong { line-height: 72px; }
+  .throttle { height: 17px; }.distance { height: 38px; }
   .about-section { padding: 75px 6%; grid-template-columns: 1fr; gap: 15px; }.about-symbol { display: none; }.contact-section { padding: 75px 6%; }.site-footer { padding: 22px 6%; flex-wrap: wrap; gap: 17px; }.site-footer > span { order: 3; width: 100%; }
 }
