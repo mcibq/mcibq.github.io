@@ -44,7 +44,7 @@ h1 span, .about-section h2 span { color: #8e9ba8; }
 .section-heading .eyebrow { margin-bottom: 13px; }
 h2 { font-size: clamp(32px, 4vw, 48px); letter-spacing: -2px; line-height: 1.15; margin: 0; }
 .section-note { max-width: 240px; color: var(--muted); font-size: 12px; line-height: 1.8; margin: 0 0 5px; }
-.project-feature { display: grid; grid-template-columns: 1.05fr .95fr; background: var(--panel); border: 1px solid var(--line); border-radius: 9px; overflow: hidden; }
+.project-feature { display: grid; margin-bottom: 20px; grid-template-columns: 1.05fr .95fr; background: var(--panel); border: 1px solid var(--line); border-radius: 9px; overflow: hidden; }
 .project-visual { min-height: 410px; position: relative; display: grid; place-items: center; overflow: hidden; background: radial-gradient(ellipse at 50% 45%,#1d5e36 0,#202f29 42%,#18231c 75%); }
 .visual-top { position: absolute; top: 22px; left: 25px; right: 25px; display: flex; justify-content: space-between; color: #80dba0; font: 9px var(--mono); letter-spacing: 1px; }
 .controller { width: min(74%,390px); height: 230px; padding: 20px; border: 1px solid #53745f; border-radius: 15px; background: linear-gradient(145deg,#303c34,#151f19); box-shadow: 0 25px 40px #0008, inset 0 1px 2px #fff3; transform: rotate(-7deg); }
