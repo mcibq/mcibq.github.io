@@ -130,7 +130,7 @@ h2 { font-size: clamp(32px, 4vw, 48px); letter-spacing: -2px; line-height: 1.15;
 .contact-section { padding: 95px 7.5%; text-align: center; background: radial-gradient(ellipse at 50% 100%,#0d4d25 0,transparent 55%); }
 .contact-section .eyebrow { margin-bottom: 15px; }.contact-section p:not(.eyebrow) { color: var(--muted); font-size: 12px; margin: 18px 0 25px; }
 .button-outline { border: 1px solid #00a651; color: var(--accent); }.button-outline:hover { background: #00e67612; }
-.site-footer { min-height: 85px; padding: 20px 7.5%; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--line); color: #82909d; font: 9px var(--mono); letter-spacing: .5px; }.site-footer .brand { color: var(--text); font: 800 17px var(--sans); }
+.site-footer { min-height: 85px; padding: 20px 7.5%; display: grid; grid-template-columns: repeat(3, 1fr); align-items: center; border-top: 1px solid var(--line); color: #82909d; font: 9px var(--mono); letter-spacing: .5px; }.site-footer .brand { color: var(--text); font: 800 17px var(--sans); }.site-footer > span { text-align: center; }.site-footer > a:last-child { justify-self: end; }
 @media (max-width: 900px) {
   .hero-decoration { right: -150px; opacity: .45; }.project-feature { grid-template-columns: 1fr; }.project-visual { min-height: 350px; }.project-info { padding: 32px; }
 }
@@ -148,5 +148,5 @@ h2 { font-size: clamp(32px, 4vw, 48px); letter-spacing: -2px; line-height: 1.15;
   .telemetry-row { height: 108px; margin-top: 6px; gap: 7px; }.metric-block { height: 108px; }
   .metric-block strong { font-size: 42px; line-height: 72px; }.gear-block strong, .speed-block strong, .rpm-block strong { font-size: 54px; line-height: 72px; }.small-block strong { line-height: 72px; }
   .throttle { height: 17px; }.distance { height: 38px; }
-  .about-section { padding: 75px 6%; grid-template-columns: 1fr; gap: 15px; }.about-symbol { display: none; }.contact-section { padding: 75px 6%; }.site-footer { padding: 22px 6%; flex-wrap: wrap; gap: 17px; }.site-footer > span { order: 3; width: 100%; }
+  .about-section { padding: 75px 6%; grid-template-columns: 1fr; gap: 15px; }.about-symbol { display: none; }.contact-section { padding: 75px 6%; }.site-footer { display: flex; padding: 22px 6%; flex-wrap: wrap; gap: 17px; }.site-footer > span { order: 3; width: 100%; text-align: center; }
 }
